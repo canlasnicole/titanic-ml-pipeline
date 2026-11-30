@@ -21,13 +21,6 @@
 | 누수 실험 (무작위 데이터, CV 밖 특성선택 vs Pipeline) | 0.890 vs 0.490 |
 | SHAP 상호작용 비중 (GradientBoosting) | 약 39% |
 
-## 🧱 구조
-```
-notebooks/   실행 결과가 포함된 Jupyter 노트북 6개
-scripts/     같은 노트북의 .py 버전
-src/         titanic_transformers.py — 커스텀 변환기 (GroupMedianAgeImputer, TitanicFeatureEngineer) + build_preprocessor()
-```
-
 ## ⚙️ 실행
 ```bash
 pip install -r requirements.txt
