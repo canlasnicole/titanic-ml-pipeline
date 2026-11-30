@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn>=1.2
+imbalanced-learn
+shap
+optuna
+mglearn
+scipy
+joblib
